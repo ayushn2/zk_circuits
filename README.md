@@ -64,3 +64,8 @@ If successful:
 ```bash
 Proof verified successfully
 ```
+
+## Resources
+- 📖 **Noir Documentation** – [https://noir-lang.org/docs](https://noir-lang.org/docs)  
+- 🛠 **Barretenberg GitHub** – [https://github.com/AztecProtocol/barretenberg](https://github.com/AztecProtocol/barretenberg)  
+- 📹 **ZK Proofs Intro (YouTube)** – [https://youtu.be/Qr2vxB7X1WA](https://youtu.be/Qr2vxB7X1WA)  
